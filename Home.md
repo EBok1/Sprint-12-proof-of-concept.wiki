@@ -1,6 +1,14 @@
 Welcome to the Sprint-12-proof-of-concept wiki!
 
+[Go to website](https://sprint-12-proof-of-concept.onrender.com/)
+
 ### Inhoud:
+1. [Analyseren](https://github.com/EBok1/Sprint-12-proof-of-concept/wiki/1.-Analyseren)
+2. [Ontwerpen](https://github.com/EBok1/Sprint-12-proof-of-concept/wiki/2.-Ontwerpen)
+3. [Bouwen](https://github.com/EBok1/Sprint-12-proof-of-concept/wiki/3.-Bouwen)
+4. [Integreren](https://github.com/EBok1/Sprint-12-proof-of-concept/wiki/4.-Integreren)
+5. [Testen](https://github.com/EBok1/Sprint-12-proof-of-concept/wiki/5.-Testen)
+6. [Feedback](https://github.com/EBok1/Sprint-12-proof-of-concept/wiki/Feedback)
 
 ***
 
